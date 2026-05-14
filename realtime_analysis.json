@@ -1,528 +1,751 @@
 [
   {
-    "timestamp": "2026-05-14T16:36:42.080040",
-    "instrument": "EUR/JPY",
-    "price": 184.66,
-    "analysis": {
-      "confidence": 0,
-      "direction": null,
-      "reason": "\u274c No entry: momentum too weak (0.032, need >0.3); trend too small (-0.6 pips, need >1); confidence too low (0.0%, need >80.0%)",
-      "momentum": 0.0321315841207673,
-      "volatility": 41.180159732058286,
-      "trend_pips": -0.568580255103414,
-      "price_position": 0.0,
-      "recent_high": 184.6705,
-      "recent_low": 184.66
-    }
-  },
-  {
-    "timestamp": "2026-05-14T16:36:42.083771",
-    "instrument": "EUR/JPY",
-    "price": 184.66,
-    "analysis": {
-      "confidence": 0,
-      "direction": null,
-      "reason": "\u274c No entry: momentum too weak (0.032, need >0.3); trend too small (-0.6 pips, need >1); confidence too low (0.0%, need >80.0%)",
-      "momentum": 0.0321315841207673,
-      "volatility": 42.562372532063186,
-      "trend_pips": -0.568580255103414,
-      "price_position": 0.0,
-      "recent_high": 184.6705,
-      "recent_low": 184.66
-    }
-  },
-  {
-    "timestamp": "2026-05-14T16:36:42.162421",
-    "instrument": "GBP/JPY",
-    "price": 213.163,
-    "analysis": {
-      "confidence": 0,
-      "direction": null,
-      "reason": "\u274c No entry: momentum too weak (-0.056, need >0.3); confidence too low (0.0%, need >80.0%)",
-      "momentum": -0.05553953081554523,
-      "volatility": 121.4408863969572,
-      "trend_pips": -1.4306252301308116,
-      "price_position": 0.0,
-      "recent_high": 213.1935,
-      "recent_low": 213.163
-    }
-  },
-  {
-    "timestamp": "2026-05-14T16:36:42.175004",
-    "instrument": "GBP/JPY",
-    "price": 213.163,
-    "analysis": {
-      "confidence": 0,
-      "direction": null,
-      "reason": "\u274c No entry: momentum too weak (-0.056, need >0.3); confidence too low (0.0%, need >80.0%)",
-      "momentum": -0.05553953081554523,
-      "volatility": 121.4408863969572,
-      "trend_pips": -1.4306252301308116,
-      "price_position": 0.0,
-      "recent_high": 213.1935,
-      "recent_low": 213.163
-    }
-  },
-  {
-    "timestamp": "2026-05-14T16:36:43.250216",
-    "instrument": "EUR/USD",
-    "price": 1.167805,
-    "analysis": {
-      "confidence": 0,
-      "direction": null,
-      "reason": "Low volatility (0.20 pips) - need >0.5 pips",
-      "momentum": 0.009272953488945895,
-      "volatility": 0.19735050600976212,
-      "trend_pips": -0.085630001327826
-    }
-  },
-  {
-    "timestamp": "2026-05-14T16:36:43.261779",
-    "instrument": "EUR/USD",
-    "price": 1.167805,
-    "analysis": {
-      "confidence": 0,
-      "direction": null,
-      "reason": "Low volatility (0.20 pips) - need >0.5 pips",
-      "momentum": 0.009236259856021178,
-      "volatility": 0.19891371663804075,
-      "trend_pips": -0.085630001327826
-    }
-  },
-  {
-    "timestamp": "2026-05-14T16:36:43.346929",
-    "instrument": "GBP/USD",
-    "price": 1.3480400000000001,
-    "analysis": {
-      "confidence": 0,
-      "direction": null,
-      "reason": "\u274c No entry: momentum too weak (-0.079, need >0.3); trend too small (-1.0 pips, need >1); confidence too low (0.0%, need >80.0%)",
-      "momentum": -0.07909583186295273,
-      "volatility": 0.5456418239109558,
-      "trend_pips": -0.9642700846329726,
-      "price_position": 0.037037037038864566,
-      "recent_high": 1.34817,
-      "recent_low": 1.3480349999999999
-    }
-  },
-  {
-    "timestamp": "2026-05-14T16:36:43.361215",
-    "instrument": "GBP/USD",
-    "price": 1.3480400000000001,
-    "analysis": {
-      "confidence": 0,
-      "direction": null,
-      "reason": "\u274c No entry: momentum too weak (-0.079, need >0.3); trend too small (-1.0 pips, need >1); confidence too low (0.0%, need >80.0%)",
-      "momentum": -0.07897995724448595,
-      "volatility": 0.5588803290715617,
-      "trend_pips": -0.9642700846329726,
-      "price_position": 0.037037037038864566,
-      "recent_high": 1.34817,
-      "recent_low": 1.3480349999999999
-    }
-  },
-  {
-    "timestamp": "2026-05-14T16:36:43.423342",
+    "timestamp": "2026-05-14T16:42:47.249421",
     "instrument": "USD/JPY",
-    "price": 158.1235,
+    "price": 158.13,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (0.019, need >0.3); trend too small (-0.6 pips, need >1); confidence too low (0.0%, need >80.0%)",
-      "momentum": 0.019328765188318924,
-      "volatility": 27.115493725942656,
-      "trend_pips": -0.6323770738009912,
-      "price_position": 0.0,
-      "recent_high": 158.1335,
-      "recent_low": 158.1235
+      "reason": "\u274c No entry: momentum too weak (0.065, need >0.3); trend too small (0.5 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.06454664032694843,
+      "volatility": 34.89826484067206,
+      "trend_pips": 0.5059384525860636,
+      "price_position": 1.0,
+      "recent_high": 158.13,
+      "recent_low": 158.122
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:43.460726",
+    "timestamp": "2026-05-14T16:42:47.272322",
     "instrument": "USD/JPY",
-    "price": 158.1235,
+    "price": 158.13,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (0.019, need >0.3); trend too small (-0.6 pips, need >1); confidence too low (0.0%, need >80.0%)",
-      "momentum": 0.019328765188318924,
-      "volatility": 27.497979723802576,
-      "trend_pips": -0.6323770738009912,
-      "price_position": 0.0,
-      "recent_high": 158.1335,
-      "recent_low": 158.1235
+      "reason": "\u274c No entry: momentum too weak (0.065, need >0.3); trend too small (0.5 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.06454664032694843,
+      "volatility": 34.24746543746025,
+      "trend_pips": 0.5059384525860636,
+      "price_position": 1.0,
+      "recent_high": 158.13,
+      "recent_low": 158.122
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:43.513311",
+    "timestamp": "2026-05-14T16:42:47.330139",
     "instrument": "EUR/JPY",
-    "price": 184.65699999999998,
+    "price": 184.63,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (0.018, need >0.3); trend too small (-0.7 pips, need >1); confidence too low (0.0%, need >80.0%)",
-      "momentum": 0.017510460716491833,
-      "volatility": 41.55184178298455,
-      "trend_pips": -0.7310317565621919,
-      "price_position": 0.0,
-      "recent_high": 184.6705,
-      "recent_low": 184.65699999999998
+      "reason": "\u274c No entry: momentum too weak (-0.001, need >0.3); trend too small (-0.4 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": -0.0014496532125292782,
+      "volatility": 43.83555127464021,
+      "trend_pips": -0.37912227776691576,
+      "price_position": 0.4399999999990905,
+      "recent_high": 184.637,
+      "recent_low": 184.6245
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:43.558960",
+    "timestamp": "2026-05-14T16:42:47.355011",
     "instrument": "EUR/JPY",
-    "price": 184.65699999999998,
+    "price": 184.63,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (0.018, need >0.3); trend too small (-0.7 pips, need >1); confidence too low (0.0%, need >80.0%)",
-      "momentum": 0.017510460716491833,
-      "volatility": 43.07906168382171,
-      "trend_pips": -0.7310317565621919,
-      "price_position": 0.0,
-      "recent_high": 184.6705,
-      "recent_low": 184.65699999999998
+      "reason": "\u274c No entry: momentum too weak (-0.001, need >0.3); trend too small (-0.4 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": -0.0014496532125292782,
+      "volatility": 40.961024835222986,
+      "trend_pips": -0.37912227776691576,
+      "price_position": 0.4399999999990905,
+      "recent_high": 184.637,
+      "recent_low": 184.6245
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:43.600779",
+    "timestamp": "2026-05-14T16:42:47.434968",
     "instrument": "GBP/JPY",
-    "price": 213.15800000000002,
+    "price": 213.0725,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (-0.077, need >0.3); confidence too low (0.0%, need >80.0%)",
-      "momentum": -0.07664756173649298,
-      "volatility": 121.36778357075777,
-      "trend_pips": -1.6651539563816329,
-      "price_position": 0.0,
-      "recent_high": 213.1935,
-      "recent_low": 213.15800000000002
+      "reason": "\u274c No entry: momentum too weak (-0.038, need >0.3); trend too small (-0.4 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": -0.038451805267593606,
+      "volatility": 40.72570850616024,
+      "trend_pips": -0.4458377526024126,
+      "price_position": 0.26923076922925565,
+      "recent_high": 213.082,
+      "recent_low": 213.06900000000002
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:43.665304",
+    "timestamp": "2026-05-14T16:42:47.440551",
     "instrument": "GBP/JPY",
-    "price": 213.15800000000002,
+    "price": 213.0725,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (-0.077, need >0.3); confidence too low (0.0%, need >80.0%)",
-      "momentum": -0.07664756173649298,
-      "volatility": 121.36778357075777,
-      "trend_pips": -1.6651539563816329,
-      "price_position": 0.0,
-      "recent_high": 213.1935,
-      "recent_low": 213.15800000000002
+      "reason": "\u274c No entry: momentum too weak (-0.038, need >0.3); trend too small (-0.4 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": -0.038451805267593606,
+      "volatility": 36.86913795208183,
+      "trend_pips": -0.4458377526024126,
+      "price_position": 0.26923076922925565,
+      "recent_high": 213.082,
+      "recent_low": 213.06900000000002
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:44.719629",
+    "timestamp": "2026-05-14T16:42:48.545931",
     "instrument": "EUR/USD",
-    "price": 1.167805,
+    "price": 1.167575,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "Low volatility (0.19 pips) - need >0.5 pips",
-      "momentum": 0.009235778402539358,
-      "volatility": 0.19457218026586415,
-      "trend_pips": -0.085630001327826
+      "reason": "Low volatility (0.45 pips) - need >0.5 pips",
+      "momentum": -0.04349344033677599,
+      "volatility": 0.4491380634064043,
+      "trend_pips": -0.8992189640999396
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:44.769309",
+    "timestamp": "2026-05-14T16:42:48.548199",
     "instrument": "EUR/USD",
-    "price": 1.167805,
+    "price": 1.167575,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "Low volatility (0.20 pips) - need >0.5 pips",
-      "momentum": 0.016047885073842267,
-      "volatility": 0.1961858529277093,
-      "trend_pips": -0.085630001327826
+      "reason": "Low volatility (0.45 pips) - need >0.5 pips",
+      "momentum": -0.060259457550330554,
+      "volatility": 0.4453619002817772,
+      "trend_pips": -0.8992189640999396
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:44.826153",
+    "timestamp": "2026-05-14T16:42:48.652271",
     "instrument": "GBP/USD",
-    "price": 1.3480400000000001,
+    "price": 1.347445,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (-0.079, need >0.3); trend too small (-1.0 pips, need >1); confidence too low (0.0%, need >80.0%)",
-      "momentum": -0.078971557288098,
-      "volatility": 0.535487835737641,
-      "trend_pips": -0.9642700846329726,
-      "price_position": 0.037037037038864566,
-      "recent_high": 1.34817,
-      "recent_low": 1.3480349999999999
+      "reason": "\u274c No entry: momentum too weak (-0.114, need >0.3); confidence too low (0.0%, need >80.0%)",
+      "momentum": -0.11402494211754784,
+      "volatility": 0.5320009398488754,
+      "trend_pips": -1.261487887861173,
+      "price_position": 0.028571428571609832,
+      "recent_high": 1.347615,
+      "recent_low": 1.34744
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:44.871679",
+    "timestamp": "2026-05-14T16:42:48.661985",
     "instrument": "GBP/USD",
-    "price": 1.3480400000000001,
+    "price": 1.347445,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (-0.077, need >0.3); trend too small (-1.0 pips, need >1); confidence too low (0.0%, need >80.0%)",
-      "momentum": -0.07736813634829189,
-      "volatility": 0.5500227268039038,
-      "trend_pips": -0.9642700846329726,
-      "price_position": 0.037037037038864566,
-      "recent_high": 1.34817,
-      "recent_low": 1.3480349999999999
+      "reason": "\u274c No entry: momentum too weak (-0.090, need >0.3); confidence too low (0.0%, need >80.0%)",
+      "momentum": -0.09047036684160736,
+      "volatility": 0.544010314444759,
+      "trend_pips": -1.261487887861173,
+      "price_position": 0.028571428571609832,
+      "recent_high": 1.347615,
+      "recent_low": 1.34744
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:44.916397",
+    "timestamp": "2026-05-14T16:42:48.739902",
     "instrument": "USD/JPY",
-    "price": 158.1235,
+    "price": 158.13,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (0.019, need >0.3); trend too small (-0.6 pips, need >1); confidence too low (0.0%, need >80.0%)",
-      "momentum": 0.019328765188318924,
-      "volatility": 28.53311915808822,
-      "trend_pips": -0.6323770738009912,
-      "price_position": 0.0,
-      "recent_high": 158.1335,
-      "recent_low": 158.1235
+      "reason": "\u274c No entry: momentum too weak (0.065, need >0.3); trend too small (0.5 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.06454664032694843,
+      "volatility": 34.711509458534955,
+      "trend_pips": 0.5059384525860636,
+      "price_position": 1.0,
+      "recent_high": 158.13,
+      "recent_low": 158.122
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:44.978020",
+    "timestamp": "2026-05-14T16:42:48.758440",
     "instrument": "USD/JPY",
-    "price": 158.1235,
+    "price": 158.13,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (0.021, need >0.3); trend too small (-0.6 pips, need >1); confidence too low (0.0%, need >80.0%)",
-      "momentum": 0.020593359390843297,
-      "volatility": 28.935272592476363,
-      "trend_pips": -0.6323770738009912,
-      "price_position": 0.0,
-      "recent_high": 158.1335,
-      "recent_low": 158.1235
+      "reason": "\u274c No entry: momentum too weak (0.065, need >0.3); trend too small (0.5 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.06549515795076656,
+      "volatility": 35.227829907626344,
+      "trend_pips": 0.5059384525860636,
+      "price_position": 1.0,
+      "recent_high": 158.13,
+      "recent_low": 158.122
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:45.003490",
+    "timestamp": "2026-05-14T16:42:48.847901",
     "instrument": "EUR/JPY",
-    "price": 184.65699999999998,
+    "price": 184.63,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (0.018, need >0.3); trend too small (-0.7 pips, need >1); confidence too low (0.0%, need >80.0%)",
-      "momentum": 0.017510460716491833,
-      "volatility": 41.43435236079351,
-      "trend_pips": -0.7310317565621919,
-      "price_position": 0.0,
-      "recent_high": 184.6705,
-      "recent_low": 184.65699999999998
+      "reason": "\u274c No entry: momentum too weak (0.022, need >0.3); trend too small (-0.4 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.022107217562855518,
+      "volatility": 40.75536774458297,
+      "trend_pips": -0.37912227776691576,
+      "price_position": 0.4399999999990905,
+      "recent_high": 184.637,
+      "recent_low": 184.6245
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:45.079518",
+    "timestamp": "2026-05-14T16:42:48.899397",
     "instrument": "EUR/JPY",
-    "price": 184.65699999999998,
+    "price": 184.63,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (0.025, need >0.3); trend too small (-0.7 pips, need >1); confidence too low (0.0%, need >80.0%)",
-      "momentum": 0.024549549311094643,
-      "volatility": 43.122564343493934,
-      "trend_pips": -0.7310317565621919,
-      "price_position": 0.0,
-      "recent_high": 184.6705,
-      "recent_low": 184.65699999999998
+      "reason": "\u274c No entry: momentum too weak (-0.001, need >0.3); trend too small (-0.4 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": -0.0014496532125292782,
+      "volatility": 37.38723787005262,
+      "trend_pips": -0.37912227776691576,
+      "price_position": 0.4399999999990905,
+      "recent_high": 184.637,
+      "recent_low": 184.6245
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:45.837504",
+    "timestamp": "2026-05-14T16:42:48.927695",
     "instrument": "GBP/JPY",
-    "price": 213.15800000000002,
+    "price": 213.0725,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (-0.077, need >0.3); confidence too low (0.0%, need >80.0%)",
-      "momentum": -0.07664756173649298,
-      "volatility": 120.13464668164062,
-      "trend_pips": -1.6651539563816329,
-      "price_position": 0.0,
-      "recent_high": 213.1935,
-      "recent_low": 213.15800000000002
+      "reason": "\u274c No entry: momentum too weak (-0.012, need >0.3); trend too small (-0.4 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": -0.011709886698625849,
+      "volatility": 36.84049704087257,
+      "trend_pips": -0.4458377526024126,
+      "price_position": 0.26923076922925565,
+      "recent_high": 213.082,
+      "recent_low": 213.06900000000002
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:45.850072",
+    "timestamp": "2026-05-14T16:42:49.003847",
     "instrument": "GBP/JPY",
-    "price": 213.15800000000002,
+    "price": 213.0725,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (-0.076, need >0.3); confidence too low (0.0%, need >80.0%)",
-      "momentum": -0.07570949083291001,
-      "volatility": 120.13464668164062,
-      "trend_pips": -1.6651539563816329,
-      "price_position": 0.0,
-      "recent_high": 213.1935,
-      "recent_low": 213.15800000000002
+      "reason": "\u274c No entry: momentum too weak (-0.038, need >0.3); trend too small (-0.4 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": -0.038451805267593606,
+      "volatility": 32.18393318960285,
+      "trend_pips": -0.4458377526024126,
+      "price_position": 0.26923076922925565,
+      "recent_high": 213.082,
+      "recent_low": 213.06900000000002
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:46.972067",
+    "timestamp": "2026-05-14T16:42:50.017313",
     "instrument": "EUR/USD",
-    "price": 1.167805,
+    "price": 1.167575,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "Low volatility (0.19 pips) - need >0.5 pips",
-      "momentum": 0.016047572112117353,
-      "volatility": 0.19169564998270613,
-      "trend_pips": -0.085630001327826
+      "reason": "Low volatility (0.43 pips) - need >0.5 pips",
+      "momentum": -0.04345836449704545,
+      "volatility": 0.42532340636322935,
+      "trend_pips": -0.8992189640999396
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:46.987575",
+    "timestamp": "2026-05-14T16:42:50.100829",
     "instrument": "EUR/USD",
-    "price": 1.167805,
+    "price": 1.167575,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "Low volatility (0.19 pips) - need >0.5 pips",
-      "momentum": 0.016047572112117353,
-      "volatility": 0.193362066830504,
-      "trend_pips": -0.085630001327826
+      "reason": "Low volatility (0.42 pips) - need >0.5 pips",
+      "momentum": -0.04352267378837021,
+      "volatility": 0.4224400023150042,
+      "trend_pips": -0.8992189640999396
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:47.076735",
+    "timestamp": "2026-05-14T16:42:50.125137",
     "instrument": "GBP/USD",
-    "price": 1.3480400000000001,
+    "price": 1.347445,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (-0.077, need >0.3); trend too small (-1.0 pips, need >1); confidence too low (0.0%, need >80.0%)",
-      "momentum": -0.07724757172941513,
-      "volatility": 0.5375381123445233,
-      "trend_pips": -0.9642700846329726,
-      "price_position": 0.037037037038864566,
-      "recent_high": 1.34817,
-      "recent_low": 1.3480349999999999
+      "reason": "Low volatility (0.50 pips) - need >0.5 pips",
+      "momentum": -0.09033241803929468,
+      "volatility": 0.4998583132581917,
+      "trend_pips": -1.261487887861173
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:47.078733",
+    "timestamp": "2026-05-14T16:42:50.769682",
     "instrument": "GBP/USD",
-    "price": 1.3480400000000001,
+    "price": 1.347445,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (-0.077, need >0.3); trend too small (-1.0 pips, need >1); confidence too low (0.0%, need >80.0%)",
-      "momentum": -0.07737007113972287,
-      "volatility": 0.5215495076112506,
-      "trend_pips": -0.9642700846329726,
-      "price_position": 0.037037037038864566,
-      "recent_high": 1.34817,
-      "recent_low": 1.3480349999999999
+      "reason": "Low volatility (0.49 pips) - need >0.5 pips",
+      "momentum": -0.09051605649695511,
+      "volatility": 0.48831057967469677,
+      "trend_pips": -1.261487887861173
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:47.203562",
+    "timestamp": "2026-05-14T16:42:50.778875",
     "instrument": "USD/JPY",
-    "price": 158.1235,
+    "price": 158.13,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (0.021, need >0.3); trend too small (-0.6 pips, need >1); confidence too low (0.0%, need >80.0%)",
-      "momentum": 0.020593359390843297,
-      "volatility": 29.509414693543217,
-      "trend_pips": -0.6323770738009912,
-      "price_position": 0.0,
-      "recent_high": 158.1335,
-      "recent_low": 158.1235
+      "reason": "\u274c No entry: momentum too weak (0.065, need >0.3); trend too small (0.5 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.06549515795076656,
+      "volatility": 35.35376767601245,
+      "trend_pips": 0.5059384525860636,
+      "price_position": 1.0,
+      "recent_high": 158.13,
+      "recent_low": 158.122
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:47.216571",
+    "timestamp": "2026-05-14T16:42:50.859784",
     "instrument": "USD/JPY",
-    "price": 158.1235,
+    "price": 158.13,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (0.021, need >0.3); trend too small (-0.6 pips, need >1); confidence too low (0.0%, need >80.0%)",
-      "momentum": 0.020593359390843297,
-      "volatility": 29.935578980353597,
-      "trend_pips": -0.6323770738009912,
-      "price_position": 0.0,
-      "recent_high": 158.1335,
-      "recent_low": 158.1235
+      "reason": "\u274c No entry: momentum too weak (0.065, need >0.3); trend too small (0.5 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.06549515795076656,
+      "volatility": 34.96665077853085,
+      "trend_pips": 0.5059384525860636,
+      "price_position": 1.0,
+      "recent_high": 158.13,
+      "recent_low": 158.122
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:47.281457",
+    "timestamp": "2026-05-14T16:42:50.877510",
     "instrument": "EUR/JPY",
-    "price": 184.65699999999998,
+    "price": 184.63,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (0.025, need >0.3); trend too small (-0.7 pips, need >1); confidence too low (0.0%, need >80.0%)",
-      "momentum": 0.024549549311094643,
-      "volatility": 40.82346819610601,
-      "trend_pips": -0.7310317565621919,
-      "price_position": 0.0,
-      "recent_high": 184.6705,
-      "recent_low": 184.65699999999998
+      "reason": "\u274c No entry: momentum too weak (0.022, need >0.3); trend too small (-0.4 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.022107217562855518,
+      "volatility": 37.27674282380199,
+      "trend_pips": -0.37912227776691576,
+      "price_position": 0.4399999999990905,
+      "recent_high": 184.637,
+      "recent_low": 184.6245
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:47.334755",
+    "timestamp": "2026-05-14T16:42:50.956246",
     "instrument": "EUR/JPY",
-    "price": 184.65699999999998,
+    "price": 184.63,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (0.025, need >0.3); trend too small (-0.7 pips, need >1); confidence too low (0.0%, need >80.0%)",
-      "momentum": 0.024549549311094643,
-      "volatility": 42.69432697161184,
-      "trend_pips": -0.7310317565621919,
-      "price_position": 0.0,
-      "recent_high": 184.6705,
-      "recent_low": 184.65699999999998
+      "reason": "\u274c No entry: momentum too weak (0.022, need >0.3); trend too small (-0.4 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.022107217562855518,
+      "volatility": 33.27035717666907,
+      "trend_pips": -0.37912227776691576,
+      "price_position": 0.4399999999990905,
+      "recent_high": 184.637,
+      "recent_low": 184.6245
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:47.374889",
+    "timestamp": "2026-05-14T16:42:50.958075",
     "instrument": "GBP/JPY",
-    "price": 213.15800000000002,
+    "price": 213.0725,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (-0.076, need >0.3); confidence too low (0.0%, need >80.0%)",
-      "momentum": -0.07570949083291001,
-      "volatility": 117.70502207727432,
-      "trend_pips": -1.6651539563816329,
-      "price_position": 0.0,
-      "recent_high": 213.1935,
-      "recent_low": 213.15800000000002
+      "reason": "\u274c No entry: momentum too weak (-0.012, need >0.3); trend too small (-0.4 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": -0.011709886698625849,
+      "volatility": 32.183933189602264,
+      "trend_pips": -0.4458377526024126,
+      "price_position": 0.26923076922925565,
+      "recent_high": 213.082,
+      "recent_low": 213.06900000000002
     }
   },
   {
-    "timestamp": "2026-05-14T16:36:47.411488",
+    "timestamp": "2026-05-14T16:42:51.041269",
     "instrument": "GBP/JPY",
-    "price": 213.15800000000002,
+    "price": 213.0725,
     "analysis": {
       "confidence": 0,
       "direction": null,
-      "reason": "\u274c No entry: momentum too weak (-0.076, need >0.3); confidence too low (0.0%, need >80.0%)",
-      "momentum": -0.07570949083291001,
-      "volatility": 117.70502207727432,
-      "trend_pips": -1.6651539563816329,
-      "price_position": 0.0,
-      "recent_high": 213.1935,
-      "recent_low": 213.15800000000002
+      "reason": "\u274c No entry: momentum too weak (-0.012, need >0.3); trend too small (-0.4 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": -0.011709886698625849,
+      "volatility": 26.310116347527476,
+      "trend_pips": -0.4458377526024126,
+      "price_position": 0.26923076922925565,
+      "recent_high": 213.082,
+      "recent_low": 213.06900000000002
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:52.063337",
+    "instrument": "EUR/USD",
+    "price": 1.167575,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "Low volatility (0.40 pips) - need >0.5 pips",
+      "momentum": -0.043433080486577805,
+      "volatility": 0.3970201506225914,
+      "trend_pips": -0.8992189640999396
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:52.175947",
+    "instrument": "EUR/USD",
+    "price": 1.167575,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "Low volatility (0.40 pips) - need >0.5 pips",
+      "momentum": -0.04349498047339782,
+      "volatility": 0.395112501560258,
+      "trend_pips": -0.8992189640999396
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:52.198294",
+    "instrument": "GBP/USD",
+    "price": 1.347445,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "Low volatility (0.44 pips) - need >0.5 pips",
+      "momentum": -0.09020526571385423,
+      "volatility": 0.4442377991820833,
+      "trend_pips": -1.261487887861173
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:52.266581",
+    "instrument": "GBP/USD",
+    "price": 1.347445,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "Low volatility (0.43 pips) - need >0.5 pips",
+      "momentum": -0.09038885796785276,
+      "volatility": 0.4329517550745896,
+      "trend_pips": -1.261487887861173
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:52.280627",
+    "instrument": "USD/JPY",
+    "price": 158.13,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "\u274c No entry: momentum too weak (0.065, need >0.3); trend too small (0.5 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.06549515795076656,
+      "volatility": 35.27825896435532,
+      "trend_pips": 0.5059384525860636,
+      "price_position": 1.0,
+      "recent_high": 158.13,
+      "recent_low": 158.122
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:52.347350",
+    "instrument": "USD/JPY",
+    "price": 158.13,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "\u274c No entry: momentum too weak (0.065, need >0.3); trend too small (0.5 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.06549515795076656,
+      "volatility": 35.01745596446644,
+      "trend_pips": 0.5059384525860636,
+      "price_position": 1.0,
+      "recent_high": 158.13,
+      "recent_low": 158.122
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:52.358379",
+    "instrument": "EUR/JPY",
+    "price": 184.63,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "\u274c No entry: momentum too weak (0.031, need >0.3); trend too small (-0.4 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.030771884111713298,
+      "volatility": 33.27494886876083,
+      "trend_pips": -0.37912227776691576,
+      "price_position": 0.4399999999990905,
+      "recent_high": 184.637,
+      "recent_low": 184.6245
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:52.442116",
+    "instrument": "GBP/JPY",
+    "price": 213.0725,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "\u274c No entry: momentum too weak (0.008, need >0.3); trend too small (-0.4 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.007997875280984668,
+      "volatility": 26.350205565259948,
+      "trend_pips": -0.4458377526024126,
+      "price_position": 0.26923076922925565,
+      "recent_high": 213.082,
+      "recent_low": 213.06900000000002
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:52.446544",
+    "instrument": "EUR/JPY",
+    "price": 184.63,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "\u274c No entry: momentum too weak (0.048, need >0.3); trend too small (-0.1 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.048103839356335484,
+      "volatility": 28.374969407656984,
+      "trend_pips": -0.05416208545719705,
+      "price_position": 0.8461538461528371,
+      "recent_high": 184.631,
+      "recent_low": 184.6245
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:52.543155",
+    "instrument": "GBP/JPY",
+    "price": 213.0725,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "\u274c No entry: momentum too weak (0.018, need >0.3); trend too small (-0.1 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.01832514634648725,
+      "volatility": 18.126867719837254,
+      "trend_pips": -0.07039807766416235,
+      "price_position": 0.6999999999954525,
+      "recent_high": 213.074,
+      "recent_low": 213.06900000000002
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:53.538343",
+    "instrument": "EUR/USD",
+    "price": 1.167575,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "Low volatility (0.36 pips) - need >0.5 pips",
+      "momentum": -0.011734279076548212,
+      "volatility": 0.3631803959471775,
+      "trend_pips": -0.6423157624292146
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:53.637923",
+    "instrument": "GBP/USD",
+    "price": 1.347445,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "Low volatility (0.37 pips) - need >0.5 pips",
+      "momentum": -0.01811707513591297,
+      "volatility": 0.37204017106857545,
+      "trend_pips": -0.6307837302315401
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:53.720239",
+    "instrument": "USD/JPY",
+    "price": 158.13,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "\u274c No entry: momentum too weak (0.064, need >0.3); trend too small (0.5 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.06423024782345793,
+      "volatility": 35.000000000008775,
+      "trend_pips": 0.5059384525860636,
+      "price_position": 1.0,
+      "recent_high": 158.13,
+      "recent_low": 158.122
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:53.730895",
+    "instrument": "GBP/USD",
+    "price": 1.347445,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "Low volatility (0.36 pips) - need >0.5 pips",
+      "momentum": -0.03981548523714127,
+      "volatility": 0.36058979464188107,
+      "trend_pips": -0.6307837302315401
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:53.798970",
+    "instrument": "EUR/JPY",
+    "price": 184.63,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "\u274c No entry: momentum too weak (0.057, need >0.3); trend too small (-0.1 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.05676822433649743,
+      "volatility": 28.530685235313197,
+      "trend_pips": -0.05416208545719705,
+      "price_position": 0.8461538461528371,
+      "recent_high": 184.631,
+      "recent_low": 184.6245
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:53.819652",
+    "instrument": "USD/JPY",
+    "price": 158.13,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "\u274c No entry: momentum too weak (0.065, need >0.3); trend too small (0.5 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.06549515795076656,
+      "volatility": 34.86481830666562,
+      "trend_pips": 0.5059384525860636,
+      "price_position": 1.0,
+      "recent_high": 158.13,
+      "recent_low": 158.122
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:53.901518",
+    "instrument": "EUR/JPY",
+    "price": 184.63,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "\u274c No entry: momentum too weak (0.048, need >0.3); trend too small (-0.1 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.048103839356335484,
+      "volatility": 27.948862032029165,
+      "trend_pips": -0.05416208545719705,
+      "price_position": 0.8461538461528371,
+      "recent_high": 184.631,
+      "recent_low": 184.6245
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:53.910720",
+    "instrument": "GBP/JPY",
+    "price": 213.0725,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "\u274c No entry: momentum too weak (0.038, need >0.3); trend too small (-0.1 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.038032168413313784,
+      "volatility": 18.242959067940802,
+      "trend_pips": -0.07039807766416235,
+      "price_position": 0.6999999999954525,
+      "recent_high": 213.074,
+      "recent_low": 213.06900000000002
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:53.981079",
+    "instrument": "GBP/JPY",
+    "price": 213.0725,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "\u274c No entry: momentum too weak (0.038, need >0.3); trend too small (-0.1 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.038032168413313784,
+      "volatility": 17.587874611000345,
+      "trend_pips": -0.07039807766416235,
+      "price_position": 0.6999999999954525,
+      "recent_high": 213.074,
+      "recent_low": 213.06900000000002
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:55.005336",
+    "instrument": "EUR/USD",
+    "price": 1.167575,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "Low volatility (0.35 pips) - need >0.5 pips",
+      "momentum": -0.011877091823117858,
+      "volatility": 0.34572387826170103,
+      "trend_pips": -0.6423157624292146
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:55.086138",
+    "instrument": "EUR/USD",
+    "price": 1.167575,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "Low volatility (0.35 pips) - need >0.5 pips",
+      "momentum": -0.011785673192217164,
+      "volatility": 0.3458524091128213,
+      "trend_pips": -0.6423157624292146
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:55.093255",
+    "instrument": "GBP/USD",
+    "price": 1.347445,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "Low volatility (0.36 pips) - need >0.5 pips",
+      "momentum": -0.01827438699692565,
+      "volatility": 0.36141696449125826,
+      "trend_pips": -0.6307837302315401
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:55.170198",
+    "instrument": "GBP/USD",
+    "price": 1.347445,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "Low volatility (0.35 pips) - need >0.5 pips",
+      "momentum": -0.018194535615529597,
+      "volatility": 0.3506977172562859,
+      "trend_pips": -0.6307837302315401
+    }
+  },
+  {
+    "timestamp": "2026-05-14T16:42:55.189256",
+    "instrument": "USD/JPY",
+    "price": 158.13,
+    "analysis": {
+      "confidence": 0,
+      "direction": null,
+      "reason": "\u274c No entry: momentum too weak (0.064, need >0.3); trend too small (0.5 pips, need >1); confidence too low (0.0%, need >80.0%)",
+      "momentum": 0.06423024782345793,
+      "volatility": 34.51408730102761,
+      "trend_pips": 0.5059384525860636,
+      "price_position": 1.0,
+      "recent_high": 158.13,
+      "recent_low": 158.122
     }
   }
 ]

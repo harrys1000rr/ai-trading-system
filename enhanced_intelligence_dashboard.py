@@ -410,8 +410,8 @@ class EnhancedIntelligenceDashboard:
             technical_confidence = technical_data.get('technical_confidence', 50)
             technical_signal = technical_data.get('overall_signal', 'NEUTRAL')
             
-            # Combined Analysis - Weight news 40%, technical 60% for scalping
-            combined_confidence = (news_confidence * 0.4) + (technical_confidence * 0.6)
+            # Combined Analysis - Weight news 5%, technical 95% for scalping
+            combined_confidence = (news_confidence * 0.05) + (technical_confidence * 0.95)
             
             # Find relevant news for this instrument
             relevant_news = []

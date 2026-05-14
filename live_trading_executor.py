@@ -267,8 +267,8 @@ class LiveTradingExecutor:
             technical_confidence = 50
             technical_signal = 'NEUTRAL'
         
-        # Combined confidence (40% news, 60% technical for scalping)
-        combined_confidence = (news_confidence * 0.4) + (technical_confidence * 0.6)
+        # Combined confidence (5% news, 95% technical for scalping)
+        combined_confidence = (news_confidence * 0.05) + (technical_confidence * 0.95)
         
         # Determine direction
         tech_score = 0

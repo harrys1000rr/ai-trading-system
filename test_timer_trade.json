@@ -1,0 +1,13 @@
+[
+  {
+    "timestamp": "2026-05-14T12:36:00.000000",
+    "instrument": "EUR/USD",
+    "direction": "BUY",
+    "size": 0.5,
+    "entry_price": 1.17024,
+    "reason": "🚀 Strong upward momentum: 0.456, trend: 2.3 pips - 5-minute scalping opportunity detected with high volatility and clear breakout pattern",
+    "confidence": 0.82,
+    "momentum": 0.456,
+    "max_hold_time": "5 minutes"
+  }
+]

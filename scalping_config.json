@@ -1,0 +1,32 @@
+{
+  "scalping_strategy": {
+    "max_hold_time_seconds": 300,
+    "profit_target_pips": 3,
+    "stop_loss_pips": 2,
+    "trade_size": 0.5,
+    "min_confidence": 0.75,
+    "min_volatility_pips": 0.5,
+    "momentum_threshold": 0.3,
+    "price_trend_threshold_pips": 1
+  },
+  "analysis_parameters": {
+    "short_momentum_window": 30,
+    "medium_momentum_window": 120,
+    "volatility_window": 60,
+    "analysis_cycle_seconds": 1,
+    "position_check_seconds": 2
+  },
+  "instruments": {
+    "EUR/USD": {"enabled": true, "pip_value": 0.0001},
+    "GBP/USD": {"enabled": true, "pip_value": 0.0001},
+    "USD/JPY": {"enabled": true, "pip_value": 0.01},
+    "EUR/JPY": {"enabled": true, "pip_value": 0.01},
+    "GBP/JPY": {"enabled": true, "pip_value": 0.01}
+  },
+  "risk_management": {
+    "max_concurrent_positions": 3,
+    "max_daily_trades": 50,
+    "max_daily_loss_pips": 20,
+    "emergency_stop_enabled": true
+  }
+}

@@ -1,0 +1,40 @@
+# Log files
+*.log
+*.log.*
+
+# Large data files  
+ai_trading_session_*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+
+# User-specific files
+ig_cookies.txt
+*.pkl
+
+# Large generated files
+hybrid_oanda_ig_trader.log
+adaptive_ai_trader.log
+rate_limited_ai_trader.log
+comprehensive_ig_analysis.log
+oanda_price_feed.log
+realtime_trading_bot.log
+single_trade_test.log
+intelligent_trading_bot.log
+trading_session.log
+
+# Screenshots
+*.png
+*.jpg
+*.jpeg
